@@ -2871,7 +2871,6 @@ double G(double a, double b, double c, double x, double y, double u) {
 
 void NumericalDE_HigherOrderODE() {
 	cout << fixed << setprecision(6);
-	cout << "\n\n FOURTH-ORDER RUNGE-KUTTA FOR SECOND-ORDER DE VIA SYSTEM FORM\n\n";
 
 	double a, b, c;
 	cout << " ENTER COEFFICIENT a FOR x IN G(x,y,u) = ax + by + cu : "; cin >> a;
